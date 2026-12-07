@@ -1,6 +1,6 @@
 # Bilder für salzburginharmony.com
 
-Stand: 2026-11-24. Wird vom Build erzeugt. Ein Bild erscheint nur, wenn die Datei unter `docs/assets/img/tours/<pfad>` liegt UND in `src/content/credits.mjs` (und BILDNACHWEISE.md) einen Lizenznachweis hat. Fehlt eines davon, wird die Station ohne Bild gestaltet – kein Platzhalter.
+Stand: 2026-12-07. Wird vom Build erzeugt. Ein Bild erscheint nur, wenn die Datei unter `docs/assets/img/tours/<pfad>` liegt UND in `src/content/credits.mjs` (und BILDNACHWEISE.md) einen Lizenznachweis hat. Fehlt eines davon, wird die Station ohne Bild gestaltet – kein Platzhalter.
 Format: JPG, Qualität ~80, Titelbild 1600 px breit, Stationen 1200×800.
 
 ## Vorhanden (10)
