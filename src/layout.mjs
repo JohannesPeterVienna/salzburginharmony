@@ -5,8 +5,8 @@ import { UI } from './i18n/ui.mjs';
 export const SITE = 'https://www.salzburginharmony.com';
 export const CLIENT = 'ca-pub-7811071715414905';
 export const GA_ID = 'G-T00HRG2YVF';
-export const BUILD_DATE = '2026-11-24';
-export const V = '20261124a';
+export const BUILD_DATE = '2026-12-07';
+export const V = '20261207a';
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const words = (html) => html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter((w) => /[\p{L}]/u.test(w)).length;

@@ -6,6 +6,7 @@
 import { LIVE } from '../content/legal-live.mjs';
 
 export const DEVIATIONS = [
+  '5 December 2026: replace retired private phone with the approved business number +43 1 9282631',
   'Editorial line (§ 25 MedienG) rewritten without the names of a family and a film',
   'Contact form: privacy link /privacy.html → /privacy/ (EN) or /de/datenschutz/ (DE); everything else unchanged',
   'Terms of use: written for the former free preview; points 1–3 and 6 adapted to the finished website, 4 and 5 unchanged',
@@ -55,7 +56,7 @@ ${LIVE.en_counter}</section>
 export const contactEn = () => `
 <span class="kicker">Contact</span>
 <h1>Contact</h1>
-<p class="lede">Corrections, questions about a walk, image credits or press enquiries: use the contact form in the legal notice or write to us by email. We read everything and answer within a few working days.</p>
+<p class="lede">Corrections, questions about a walk, image credits or press enquiries: use the contact form in the legal notice or write to us by email.</p>
 ${LIVE.en_owner}
 ${LIVE.en_reach}
 <p class="row"><a class="btn" href="/imprint/#contact-form">Open the contact form</a></p>
@@ -106,7 +107,7 @@ ${LIVE.de_counter}</section>
 export const contactDe = () => `
 <span class="kicker">Kontakt</span>
 <h1>Kontakt</h1>
-<p class="lede">Korrekturen, Fragen zu einem Spaziergang, Bildnachweise oder Presseanfragen: Nutze das Kontaktformular im Impressum oder schreib uns per E-Mail. Wir lesen alles und antworten innerhalb weniger Werktage.</p>
+<p class="lede">Korrekturen, Fragen zu einem Spaziergang, Bildnachweise oder Presseanfragen: Nutze das Kontaktformular im Impressum oder schreib uns per E-Mail.</p>
 ${LIVE.de_owner}
 ${LIVE.de_reach}
 <p class="row"><a class="btn" href="/de/impressum/#contact-form">Zum Kontaktformular</a></p>
